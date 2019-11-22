@@ -1,7 +1,29 @@
 # Database schema
 ### Users
+```mysql
+create table users
+(
+    id           bigint unsigned  NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    first_name   varchar(255)      null,
+    last_name    varchar(255)      null,
+    email        varchar(255)      not null,
+    password     varchar(255)      null,
+    role         enum ('ADMIN','WORKER'),
+    created_date datetime         not null,
+    updated_date datetime         not null,
+    active       boolean default FALSE
+    email_uuid   varchar(32)      not null
+    account_id   int              not null
+);
+```
+| id | first_name | last_name | email | password | role | created_date | updated_date | active | email_uuid | account_id |
+|----|------------|-----------|-------|----------|------|--------------|--------------|--------|------------|------------|
+| 1  | Mariia     | Slobodian | slobodjanmarija1@gmail.com | qwety_1 | ADMIN | 2019-01-01 00:00:00 | 2019-01-01 00:00:00 | TRUE | 550e8400-e29b | 1 |
+| 2  | Volodymyr | Huk | huk.volodymyr@gmail.com | qwety_2 | WORKER | 2019-05-01 00:00:00 | 2019-05-01 00:00:00 | TRUE | 740e8400-e29b | 1 |
+| 3  | null | null | svefankiv.olha@gmail.com | null | WORKER | 2019-01-02 00:12:00 | 2019-01-02 00:12:00 | FALSE | 890e8400-e34b | 1 |
 
 ***
+
 ### Accounts
 
 ***
