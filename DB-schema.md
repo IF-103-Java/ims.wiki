@@ -13,7 +13,7 @@ create table users
     updated_date datetime         not null,
     active       boolean default FALSE
     email_uuid   varchar(32)      not null
-    account_id   int              not null
+    account_id   int              null
 );
 ```
 | id | first_name | last_name | email | password | role | created_date | updated_date | active | email_uuid | account_id |
