@@ -19,15 +19,69 @@
 
 
 ### Transactions
-
+```mysql
+create table transactions
+(
+    id           bigint unsigned  NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    timestamp    timestamp,
+    account_id   int(11)          null,
+    associate_id int(11)          null,
+    item_id      int(11)          not null,
+    quantity     int(11) unsigned not null,
+    moved_from   int(11)          null,
+    moved_to     int(11)          null,
+    type         enum ('IN', 'OUT', 'MOVE')
+);
+```
+| timestamp | account_id | associate_id | item_id | quantity | moved_from | moved_to | type |
+|-----------|------------|--------------|---------|----------|------------|----------|------|
+|2019-01-01 00:00:00| 1  |      1       |    1    |    10    |     null   |    null  |  IN  |
+|2019-12-31 10:30:00| 1  |      10      |    3    |    20    |     null   |    null  |  OUT |
+|2020-01-20 00:30:00| 2  |      null    |    2    |     1    |     22     |    5     | MOVE |
 ***
 
-
 ### Associates
+```mysql
+create table associates
+(
+    id              int(11) unsigned NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    account_id      int(11)          not null,
+    name            varchar(45)      not null,
+    email           varchar(60)      null,
+    phone           varchar(20)      null,
+    additional_info mediumtext       null,
+    type            enum ('CLIENT', 'SUPPLIER'),
+    active          boolean default TRUE
+);
+```
+
+| account_id | name | email | phone | additional_info | type | active |
+|------------|------|-------|-------|-----------------|------|--------|
+|1| John Doe | john.doe@shopify.com | null | null   | CLIENT |  TRUE  |
+|1| Charles Brocade | charly.br@gmail.com  | +1-541-754-3010 | null   | SUPPLIER |  TRUE  |
+|2| Kevin Buttler | kevin.b@gmail.com  | null | Inactive supplier   | SUPPLIER |  FALSE  |
 
 ***
 
 ### Addresses
+```mysql
+create table addresses
+(
+    id        int(11) unsigned NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    country   varchar(255)     null,
+    region    varchar(255)     null,
+    city      varchar(255)     null,
+    street    varchar(255)     null,
+    zip       varchar(11)      null,
+    latitude  decimal(10, 8)   null,
+    longitude decimal(11, 8)   null
+);
+```
+| country | region | city | street | zip | latitude | longitude |
+|---------|--------|------|--------|-----|----------|-----------|
+| Japan |   Kantō  | Tokyo | Kyobashi MID Bldg., 13-10, Kyobashi 2-chome, Chuo-ku |  153-0051 | 35.6850 | 139.7514 |
+| United States |   New York  | Mid-Atlantic | 151 Pennington Street Brooklyn, NY 11236 |  153-0051 | 40.6943 | -73.9249 |
 
+				
 ***
 ![DB ERD](link_on_erd_here)
