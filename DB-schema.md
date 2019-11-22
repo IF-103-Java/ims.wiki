@@ -80,7 +80,7 @@ create table addresses
 | country | region | city | street | zip | latitude | longitude |
 |---------|--------|------|--------|-----|----------|-----------|
 | Japan |   Kantō  | Tokyo | Kyobashi MID Bldg., 13-10, Kyobashi 2-chome, Chuo-ku |  153-0051 | 35.6850 | 139.7514 |
-| United States |   New York  | Mid-Atlantic | 151 Pennington Street Brooklyn, NY 11236 |  153-0051 | 40.6943 | -73.9249 |
+| United States |   New York  | Mid-Atlantic | 151 Pennington Street Brooklyn, NY 11236 |  10004 | 40.6943 | -73.9249 |
 
 				
 ***
