@@ -18,9 +18,9 @@ create table users
 ```
 | id | first_name | last_name | email | password | role | created_date | updated_date | active | email_uuid | account_id |
 |----|------------|-----------|-------|----------|------|--------------|--------------|--------|------------|------------|
-| 1  | Mariia     | Slobodian | slobodjanmarija1@gmail.com | qwety_1 | ADMIN | 2019-01-01 00:00:00 | 2019-01-01 00:00:00 | TRUE | 550e8400-e29b | 1 |
-| 2  | Volodymyr | Huk | huk.volodymyr@gmail.com | qwety_2 | WORKER | 2019-05-01 00:00:00 | 2019-05-01 00:00:00 | TRUE | 740e8400-e29b | 1 |
-| 3  | null | null | svefankiv.olha@gmail.com | null | WORKER | 2019-01-02 00:12:00 | 2019-01-02 00:12:00 | FALSE | 890e8400-e34b | 1 |
+| 1  | Mariia     | Slobodian | slobodjanmarija1@gmail.com | qwety_1 | ADMIN | 2019-01-01 00:00:00 | 2019-01-01 00:00:00 | TRUE | 03bfe72c-0d5d-11ea-8d71-362b9e155667 | 1 |
+| 2  | Volodymyr | Huk | huk.volodymyr@gmail.com | qwety_2 | WORKER | 2019-05-01 00:00:00 | 2019-05-01 00:00:00 | TRUE | 1874136e-0d5d-11ea-8d71-362b9e155667 | 1 |
+| 3  | null | null | svefankiv.olha@gmail.com | null | WORKER | 2019-01-02 00:12:00 | 2019-01-02 00:12:00 | FALSE | 2de6f4dc-0d5d-11ea-8d71-362b9e155667 | 1 |
 
 ***
 
