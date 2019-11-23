@@ -32,7 +32,32 @@ create table users
 
 ***
 ### Items
-
+ ```mysql
+create table Items(id bigint AUTO_INCREMENT PRIMARY KEY,
+ name_item varchar(255) NOT NULL,
+ unit varchar(255) not null,
+ description varchar(255) not null ,
+ volume varchar(255) not null,
+ active tinyint not null,
+ account_id bigint not null );
+```
+| id | name_item | unit | description | volume | active | account_id |
+|----|-----------|------|-------------|--------|--------|------------|
+|1   | Devaytis   |block| high carbonated mineral water  |12 	|1 	|1|
+|2   |Bonakva 	 |block| low carbonated mineral water   |6 	|1 	|2|
+|3   |Artesiancka|block| high carbonated mineral water  |9 	|1 	|3|
+ 
+```mysql
+create table SavedItems(id bigint AUTO_INCREMENT PRIMARY KEY,
+ items_id bigint NOT NULL,
+ quantity int NOT NULL,
+ warehouse_id bigint not null);
+```
+| id | items_id | quantity | warehouse_id |
+|----|----------|----------|--------------|
+| 1  | 1        |100       |1| 
+| 2  | 2        |120       |2| 
+| 3  | 3        |90        |3| 
 ***
 
 ### Events
