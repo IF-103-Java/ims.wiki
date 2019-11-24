@@ -29,6 +29,23 @@ create table users
 ***
 
 ### Warehouses
+```mysql
+CREATE TABLE `ims`.`warehouses` (
+  `id` INT UNSIGNED NOT NULL,
+  `name` VARCHAR(45) NOT NULL,
+  `info` VARCHAR(100) NULL,
+  `capacity` INT UNSIGNED NULL,
+  `is_bottom` TINYINT(1) NOT NULL,
+  `parent_id` UNSIGNED INT NULL,
+  `account_id` INT NOT NULL,
+  `active` TINYINT NULL,
+  PRIMARY KEY (`id`),
+  UNIQUE INDEX `id_UNIQUE` (`id` ASC) VISIBLE);
+
+ALTER TABLE `ims`.`warehouses` 
+ADD CONSTRAINT `parent`
+  FOREIGN KEY (`parent_id`)
+  REFERENCES `ims`.`warehouses` (`id`);
 
 ***
 ### Items
