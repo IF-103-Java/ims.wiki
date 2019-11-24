@@ -46,7 +46,7 @@ ALTER TABLE warehouses
 ADD CONSTRAINT parent
   FOREIGN KEY (parent_id)
   REFERENCES warehouses (id);
-
+```
 ***
 ### Items
  ```mysql
