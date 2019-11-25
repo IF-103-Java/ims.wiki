@@ -46,7 +46,7 @@ CREATE TABLE IF NOT EXISTS inventory_db.account_types (
   max_users           INT         NOT NULL,
   max_supliers        INT         NOT NULL,
   max_clients         INT         NOT NULL,
-  active              TINYINT     NULL,
+  active              TINYINT(1)     NULL,
 );
 ```
 ***
