@@ -26,7 +26,8 @@ create table users
 
 ### Accounts
 ```mysql
-CREATE TABLE IF NOT EXISTS inventory_db.accounts (
+CREATE TABLE 
+(
   id           INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
   name         VARCHAR(45)              NOT NULL,
   type         ENUM('Basic', 'Premium') NOT NULL,
@@ -38,7 +39,8 @@ CREATE TABLE IF NOT EXISTS inventory_db.accounts (
 ***
 ### Account_types
 ```mysql
-CREATE TABLE IF NOT EXISTS inventory_db.account_types (
+CREATE TABLE 
+(
   id INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
   type_name           VARCHAR(45) NOT NULL,
   max_warehouses      INT         NOT NULL,
