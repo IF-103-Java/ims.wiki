@@ -182,7 +182,7 @@ CREATE TABLE events
 ```
 | id | message | date | org_id | warehouse_id | author_id | type | transaction_id |
 |----|---------|------|--------|--------------|-----------|------|----------------|
-|2707|User has connected|2000-07-27|7|34432|USER|NULL|
-|2222|Roshen delivered candies|2005-01-13|2|53872|ITEM|66723|
+|2707|User has connected|2000-07-27|122|7|34432|USER|NULL|
+|2222|Roshen delivered candies|2005-01-13|235|2|53872|ITEM|66723|
 ***
 ![DB ERD](link_on_erd_here)
