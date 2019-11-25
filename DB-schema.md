@@ -3,17 +3,17 @@
 ```mysql
 create table users
 (
-    id           bigint unsigned  NOT NULL AUTO_INCREMENT PRIMARY KEY,
-    first_name   varchar(255)      null,
-    last_name    varchar(255)      null,
-    email        varchar(255)      not null,
-    password     varchar(255)      null,
+    id           bigint unsigned NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    first_name   varchar(255)    null,
+    last_name    varchar(255)    null,
+    email        varchar(255)    not null,
+    password     varchar(255)    null,
     role         enum ('ADMIN','WORKER'),
-    created_date datetime         not null,
-    updated_date datetime         not null,
-    active       boolean default FALSE
-    email_uuid   varchar(32)      not null
-    account_id   int              null
+    created_date datetime        not null,
+    updated_date datetime        not null,
+    active       boolean default FALSE,
+    email_uuid   varchar(32)     not null,
+    account_id   int             null
 );
 ```
 | id | first_name | last_name | email | password | role | created_date | updated_date | active | email_uuid | account_id |
@@ -32,33 +32,40 @@ create table users
 
 ### Warehouses
 ```mysql
-CREATE TABLE warehouses (
-  id          INT UNSIGNED NOT NULL,
-  name        VARCHAR(45)  NOT NULL,
-  info        VARCHAR(100) NULL,
-  capacity    INT UNSIGNED NULL,
-  is_bottom   TINYINT(1)   NOT NULL,
-  parent_id   UNSIGNED INT NULL,
-  account_id  INT          NOT NULL,
-  active      TINYINT(1)   NULL,
-  PRIMARY KEY (id),
-  UNIQUE INDEX id_UNIQUE (id ASC) VISIBLE);
+CREATE TABLE warehouses
+(
+    id         INT UNSIGNED NOT NULL,
+    name       VARCHAR(45)  NOT NULL,
+    info       VARCHAR(100) NULL,
+    capacity   INT UNSIGNED NULL,
+    is_bottom  TINYINT(1)   NOT NULL,
+    parent_id  INT UNSIGNED NULL,
+    account_id INT          NOT NULL,
+    active     TINYINT(1)   NULL,
+    PRIMARY KEY (id),
+    UNIQUE INDEX id_UNIQUE (id ASC) VISIBLE
+);
 
 ALTER TABLE warehouses
-ADD CONSTRAINT parent
-  FOREIGN KEY (parent_id)
-  REFERENCES warehouses (id);
+    ADD CONSTRAINT parent
+        FOREIGN KEY (parent_id)
+            REFERENCES warehouses (id);
 ```
+
 ***
+
 ### Items
- ```mysql
-create table Items(id bigint AUTO_INCREMENT PRIMARY KEY,
- name_item varchar(255) NOT NULL,
- unit varchar(255) not null,
- description varchar(255) not null ,
- volume varchar(255) not null,
- active tinyint not null,
- account_id bigint not null );
+```mysql
+create table items
+(
+    id          bigint AUTO_INCREMENT PRIMARY KEY,
+    name_item   varchar(255) NOT NULL,
+    unit        varchar(255) not null,
+    description varchar(255) not null,
+    volume      varchar(255) not null,
+    active      tinyint      not null,
+    account_id  bigint       not null
+);
 ```
 | id | name_item | unit | description | volume | active | account_id |
 |----|-----------|------|-------------|--------|--------|------------|
@@ -66,17 +73,25 @@ create table Items(id bigint AUTO_INCREMENT PRIMARY KEY,
 |2   |Bonakva 	 |block| low carbonated mineral water   |6 	|1 	|2|
 |3   |Artesiancka|block| high carbonated mineral water  |9 	|1 	|3|
  
+
+***
+
+### Saved Items
 ```mysql
-create table SavedItems(id bigint AUTO_INCREMENT PRIMARY KEY,
- items_id bigint NOT NULL,
- quantity int NOT NULL,
- warehouse_id bigint not null);
+create table saved_items
+(
+    id           bigint AUTO_INCREMENT PRIMARY KEY,
+    items_id     bigint NOT NULL,
+    quantity     int    NOT NULL,
+    warehouse_id bigint not null
+);
 ```
 | id | items_id | quantity | warehouse_id |
 |----|----------|----------|--------------|
 | 1  | 1        |100       |1| 
 | 2  | 2        |120       |2| 
 | 3  | 3        |90        |3| 
+
 ***
 
 ### Events
@@ -84,7 +99,6 @@ create table SavedItems(id bigint AUTO_INCREMENT PRIMARY KEY,
 
 ```
 ***
-
 
 ### Transactions
 ```mysql
@@ -149,7 +163,6 @@ create table addresses
 |---------|--------|------|--------|-----|----------|-----------|
 | Japan |   Kantō  | Tokyo | Kyobashi MID Bldg., 13-10, Kyobashi 2-chome, Chuo-ku |  153-0051 | 35.6850 | 139.7514 |
 | United States |  Mid-Atlantic | New York | 151 Pennington Street Brooklyn, NY 11236 |  10004 | 40.6943 | -73.9249 |
-
-				
+			
 ***
 ![DB ERD](link_on_erd_here)
