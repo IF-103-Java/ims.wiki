@@ -96,8 +96,22 @@ create table saved_items
 
 ### Events
 ```mysql
-
+CREATE TABLE events
+(
+    id             int(11) unsigned NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    message        text             NOT NULL,
+    date           datetime         NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    org_id         int(11)          NOT NULL,
+    warehouse_id   int(11)                   DEFAULT NULL,
+    author_id      int(11)          NOT NULL,
+    type           enum ('ORGANIZATION', 'TRANSACTION', 'USER', 'ITEM'),
+    transaction_id int(11)                   DEFAULT NULL
+);
 ```
+| id | message | date | org_id | warehouse_id | author_id | type | transaction_id |
+|----|---------|------|--------|--------------|-----------|------|----------------|
+|2707|User has connected|2000-07-27|122|7|34432|USER|NULL|
+|2222|Roshen delivered candies|2005-01-13|235|2|53872|ITEM|66723|
 ***
 
 ### Transactions
@@ -163,26 +177,6 @@ create table addresses
 |---------|--------|------|--------|-----|----------|-----------|
 | Japan |   Kantō  | Tokyo | Kyobashi MID Bldg., 13-10, Kyobashi 2-chome, Chuo-ku |  153-0051 | 35.6850 | 139.7514 |
 | United States |  Mid-Atlantic | New York | 151 Pennington Street Brooklyn, NY 11236 |  10004 | 40.6943 | -73.9249 |
-			
-***
 
-### Events
-```mysql
-CREATE TABLE events
-(
-   id int(11) unsigned NOT NULL AUTO_INCREMENT PRIMARY KEY,
-   message text NOT NULL,
-   date datetime NOT NULL DEFAULT CURRENT_TIMESTAMP,
-   org_id int(11) NOT NULL,
-   warehouse_id int(11) DEFAULT NULL,
-   author_id int(11) NOT NULL,
-   type enum ('ORGANIZATION', 'TRANSACTION', 'USER', 'ITEM'),
-   transaction_id int(11) DEFAULT NULL
-);
-```
-| id | message | date | org_id | warehouse_id | author_id | type | transaction_id |
-|----|---------|------|--------|--------------|-----------|------|----------------|
-|2707|User has connected|2000-07-27|122|7|34432|USER|NULL|
-|2222|Roshen delivered candies|2005-01-13|235|2|53872|ITEM|66723|
 ***
 ![DB ERD](link_on_erd_here)
