@@ -26,7 +26,28 @@ create table users
 
 ### Accounts
 ```mysql
-
+CREATE TABLE IF NOT EXISTS inventory_db.accounts (
+  id           INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+  name         VARCHAR(45)              NOT NULL,
+  type         ENUM('Basic', 'Premium') NOT NULL,
+  admin_id     INT                      NOT NULL,
+  created_date DATETIME                 NOT NULL,
+  active       TINYINT(1)               NOT NULL,
+);
+```
+***
+### Account_types
+```mysql
+CREATE TABLE IF NOT EXISTS inventory_db.account_types (
+  id INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
+  type_name           VARCHAR(45) NOT NULL,
+  max_warehouses      INT         NOT NULL,
+  max_warehouse_depth INT         NOT NULL,
+  max_users           INT         NOT NULL,
+  max_supliers        INT         NOT NULL,
+  max_clients         INT         NOT NULL,
+  active              TINYINT     NULL,
+);
 ```
 ***
 
