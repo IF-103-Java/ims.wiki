@@ -46,7 +46,7 @@ CREATE TABLE
   max_warehouses      INT         NOT NULL,
   max_warehouse_depth INT         NOT NULL,
   max_users           INT         NOT NULL,
-  max_supliers        INT         NOT NULL,
+  max_suppliers        INT         NOT NULL,
   max_clients         INT         NOT NULL,
   active              TINYINT(1)     NULL,
 );
