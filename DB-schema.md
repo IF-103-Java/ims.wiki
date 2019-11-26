@@ -124,7 +124,7 @@ CREATE TABLE events
     id             int(11) unsigned NOT NULL AUTO_INCREMENT PRIMARY KEY,
     message        text             NOT NULL,
     date           datetime         NOT NULL DEFAULT CURRENT_TIMESTAMP,
-    org_id         int(11)          NOT NULL,
+    account_id     int(11)          NOT NULL,
     warehouse_id   int(11)                   DEFAULT NULL,
     author_id      int(11)          NOT NULL,
     type           enum ('ORGANIZATION', 'TRANSACTION', 'USER', 'ITEM'),
