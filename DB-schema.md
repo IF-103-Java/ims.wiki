@@ -33,7 +33,7 @@ CREATE TABLE
   type         ENUM('Basic', 'Premium') NOT NULL,
   admin_id     INT                      NOT NULL,
   created_date DATETIME                 NOT NULL,
-  active       TINYINT(1)               NOT NULL,
+  active       boolean default FALSE
 );
 ```
 ***
@@ -48,7 +48,7 @@ CREATE TABLE
   max_users           INT         NOT NULL,
   max_suppliers        INT         NOT NULL,
   max_clients         INT         NOT NULL,
-  active              TINYINT(1)     NULL,
+  active              boolean default FALSE
 );
 ```
 ***
