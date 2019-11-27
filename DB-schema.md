@@ -43,10 +43,11 @@ CREATE TABLE
 (
   id INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
   type_name           VARCHAR(45) NOT NULL,
+  price               INT         NOT NULL,
   max_warehouses      INT         NOT NULL,
   max_warehouse_depth INT         NOT NULL,
   max_users           INT         NOT NULL,
-  max_suppliers        INT         NOT NULL,
+  max_suppliers       INT         NOT NULL,
   max_clients         INT         NOT NULL,
   active              boolean default TRUE
 );
