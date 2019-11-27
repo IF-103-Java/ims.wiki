@@ -85,7 +85,7 @@ create table items
     name_item   varchar(255) NOT NULL,
     unit        varchar(255) not null,
     description varchar(255) not null,
-    volume      varchar(255) not null,
+    volume      int not null,
     active      tinyint      not null,
     account_id  bigint       not null
 );
