@@ -143,8 +143,8 @@ CREATE TABLE events
 create table transactions
 (
     id           bigint unsigned  NOT NULL AUTO_INCREMENT PRIMARY KEY,
-    timestamp    timestamp,
-    account_id   int(11)          not null,
+    timestamp    timestamp DEFAULT CURRENT_TIMESTAMP,
+    account_id   int(11)          null,
     associate_id int(11)          null,
     item_id      int(11)          not null,
     quantity     int(11) unsigned not null,
