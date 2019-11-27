@@ -48,7 +48,7 @@ CREATE TABLE
   max_users           INT         NOT NULL,
   max_suppliers        INT         NOT NULL,
   max_clients         INT         NOT NULL,
-  active              boolean default FALSE
+  active              boolean default TRUE
 );
 ```
 ***
