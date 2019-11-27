@@ -105,7 +105,7 @@ create table items
 create table saved_items
 (
     id           bigint AUTO_INCREMENT PRIMARY KEY,
-    items_id     bigint NOT NULL,
+    item_id     bigint NOT NULL,
     quantity     int    NOT NULL,
     warehouse_id bigint not null
 );
