@@ -43,7 +43,7 @@ CREATE TABLE
 (
   id INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
   type_name           VARCHAR(45) NOT NULL,
-  price               INT         NOT NULL,
+  price               DOUBLE      NOT NULL,
   max_warehouses      INT         NOT NULL,
   max_warehouse_depth INT         NOT NULL,
   max_users           INT         NOT NULL,
