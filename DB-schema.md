@@ -29,10 +29,10 @@ create table users
 CREATE TABLE 
 (
   id           INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
-  name         VARCHAR(45)              NOT NULL,
-  type         ENUM('Basic', 'Premium') NOT NULL,
-  admin_id     INT                      NOT NULL,
-  created_date DATETIME                 NOT NULL,
+  name         VARCHAR(45) NOT NULL,
+  type_id      INT         NOT NULL,
+  admin_id     INT         NOT NULL,
+  created_date DATETIME    NOT NULL,
   active       boolean default FALSE
 );
 ```
