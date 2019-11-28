@@ -144,7 +144,7 @@ create table transactions
 (
     id           bigint unsigned  NOT NULL AUTO_INCREMENT PRIMARY KEY,
     timestamp    timestamp        not null default CURRENT_TIMESTAMP,
-    account_id   int(11)          null,
+    account_id   int(11)          not null,
     associate_id int(11)          null,
     item_id      int(11)          not null,
     quantity     int(11) unsigned not null,
