@@ -44,6 +44,7 @@ CREATE TABLE
   id INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
   name                VARCHAR(45) NOT NULL,
   price               DOUBLE      NOT NULL,
+  level               INT         NOT NULL,
   max_warehouses      INT         NOT NULL,
   max_warehouse_depth INT         NOT NULL,
   max_users           INT         NOT NULL,
