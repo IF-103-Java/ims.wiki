@@ -143,17 +143,18 @@ CREATE TABLE events
 ```mysql
 create table transactions
 (
-    id           bigint unsigned  NOT NULL AUTO_INCREMENT PRIMARY KEY,
-    timestamp    timestamp        not null default CURRENT_TIMESTAMP,
+    id           bigint unsigned  not null auto_increment primary key,
+    timestamp    timestamp        not null default current_timestamp,
     account_id   int(11)          not null,
-    associate_id int(11)          null,
     item_id      int(11)          not null,
     quantity     int(11) unsigned not null,
+    associate_id int(11)          null,
     moved_from   int(11)          null,
     moved_to     int(11)          null,
     type         enum ('IN', 'OUT', 'MOVE')
 );
 ```
+
 | timestamp | account_id | associate_id | item_id | quantity | moved_from | moved_to | type |
 |-----------|------------|--------------|---------|----------|------------|----------|------|
 |2019-01-01 00:00:00| 1  |      1       |    1    |    10    |     null   |    null  |  IN  |
@@ -188,13 +189,14 @@ create table associates
 ```mysql
 create table addresses
 (
-    id        int(11) unsigned NOT NULL AUTO_INCREMENT PRIMARY KEY,
+    id        int(11) unsigned not null auto_increment primary key,
     country   varchar(255)     null,
+    state     varchar(255)     null,
     city      varchar(255)     null,
-    address   varchar(255)     null,
+    street    varchar(255)     null,
     zip       varchar(11)      null,
-    latitude  decimal(10, 8)   null,
-    longitude decimal(11, 8)   null
+    latitude  float(10, 8)     null,
+    longitude float(11, 8)     null
 );
 ```
 | country | city | address | zip | latitude | longitude |
