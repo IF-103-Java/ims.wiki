@@ -101,3 +101,5 @@ Array  | ARRAY
 Struct | STRUCT
 Ref | REF
 Java class | JAVA_OBJECT
+
+[Doc](https://www.cs.mun.ca/java-api-1.5/guide/jdbc/getstart/mapping.html)
