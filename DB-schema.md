@@ -145,12 +145,12 @@ create table transactions
 (
     id           bigint unsigned  not null auto_increment primary key,
     timestamp    timestamp        not null default current_timestamp,
-    account_id   int(11)          not null,
-    item_id      int(11)          not null,
+    account_id   int(11) unsigned not null,
+    item_id      int(11) unsigned not null,
     quantity     int(11) unsigned not null,
-    associate_id int(11)          null,
-    moved_from   int(11)          null,
-    moved_to     int(11)          null,
+    associate_id int(11) unsigned null,
+    moved_from   int(11) unsigned null,
+    moved_to     int(11) unsigned null,
     type         enum ('IN', 'OUT', 'MOVE')
 );
 ```
