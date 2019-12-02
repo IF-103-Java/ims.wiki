@@ -192,7 +192,7 @@ create table addresses
     id        int(11) unsigned not null auto_increment primary key,
     country   varchar(255)     null,
     city      varchar(255)     null,
-    street    varchar(255)     null,
+    address   varchar(255)     null,
     zip       varchar(11)      null,
     latitude  float(10, 8)     null,
     longitude float(11, 8)     null
