@@ -26,20 +26,20 @@ create table users
 
 ### Accounts
 ```mysql
-CREATE TABLE 
+CREATE TABLE accounts
 (
   id           INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
   name         VARCHAR(45) NOT NULL,
   type_id      INT         NOT NULL,
   admin_id     INT         NOT NULL,
   created_date DATETIME    NOT NULL,
-  active       boolean default FALSE
+  active       boolean default TRUE
 );
 ```
 ***
 ### Account_types
 ```mysql
-CREATE TABLE 
+CREATE TABLE account_types
 (
   id INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
   name                VARCHAR(45) NOT NULL,
