@@ -146,6 +146,7 @@ create table transactions
     id           bigint unsigned  not null auto_increment primary key,
     timestamp    timestamp        not null default current_timestamp,
     account_id   int(11) unsigned not null,
+    worker_id    int(11) unsigned not null,
     item_id      int(11) unsigned not null,
     quantity     int(11) unsigned not null,
     associate_id int(11) unsigned null,
@@ -155,11 +156,11 @@ create table transactions
 );
 ```
 
-| timestamp | account_id | associate_id | item_id | quantity | moved_from | moved_to | type |
-|-----------|------------|--------------|---------|----------|------------|----------|------|
-|2019-01-01 00:00:00| 1  |      1       |    1    |    10    |     null   |    null  |  IN  |
-|2019-12-31 10:30:00| 1  |      10      |    3    |    20    |     null   |    null  |  OUT |
-|2020-01-20 00:30:00| 2  |      null    |    2    |     1    |     22     |    5     | MOVE |
+| timestamp | account_id | worker_id | associate_id | item_id | quantity | moved_from | moved_to | type |
+|-----------|------------|-----------|--------------|---------|----------|------------|----------|------|
+|2019-01-01 00:00:00| 1  |      1    |       1      |    1    |    10    |     null   |    null  |  IN  |
+|2019-12-31 10:30:00| 1  |      1    |      10      |    3    |    20    |     null   |    null  |  OUT |
+|2020-01-20 00:30:00| 2  |      2    |      null    |    2    |     1    |     22     |    5     | MOVE |
 ***
 
 ### Associates
