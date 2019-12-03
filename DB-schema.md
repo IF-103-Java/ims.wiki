@@ -189,19 +189,21 @@ create table associates
 ```mysql
 create table addresses
 (
-    id        int(11) unsigned not null auto_increment primary key,
-    country   varchar(255)     null,
-    city      varchar(255)     null,
-    address   varchar(255)     null,
-    zip       varchar(11)      null,
-    latitude  float(10, 8)     null,
-    longitude float(11, 8)     null
+    id           int(11) unsigned not null auto_increment primary key,
+    country      varchar(255)     null,
+    city         varchar(255)     null,
+    address      varchar(255)     null,
+    zip          varchar(11)      null,
+    latitude     float(10, 8)     null,
+    longitude    float(11, 8)     null,
+    warehouse_id int(11) unsigned null,
+    associate_id int(11) unsigned null
 );
 ```
-| country | city | address | zip | latitude | longitude |
-|---------|------|--------|-----|----------|-----------|
-| Japan |  Tokyo | Kyobashi MID Bldg., 13-10, Kyobashi 2-chome, Chuo-ku |  153-0051 | 35.6850 | 139.7514 |
-| United States  | New York | 151 Pennington Street Brooklyn, NY 11236 |  10004 | 40.6943 | -73.9249 |
+| country | city | address | zip | latitude | longitude | warehouse_id | associate_id |
+|---------|------|--------|-----|----------|-----------|---------------|--------------|
+| Japan |  Tokyo | Kyobashi MID Bldg., 13-10, Kyobashi 2-chome, Chuo-ku |  153-0051 | 35.6850 | 139.7514 | null | 2|
+| United States  | New York | 151 Pennington Street Brooklyn, NY 11236 |  10004 | 40.6943 | -73.9249 | 1 | null |
 
 ***
 ![DB ERD](link_on_erd_here)
