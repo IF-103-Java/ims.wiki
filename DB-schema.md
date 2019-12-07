@@ -12,7 +12,7 @@ create table users
     created_date datetime        not null,
     updated_date datetime        not null,
     active       boolean default FALSE,
-    email_uuid   varchar(32)     not null,
+    email_uuid   varchar(64)     not null,
     account_id   int             null
 );
 ```
