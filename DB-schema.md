@@ -3,17 +3,17 @@
 ```mysql
 create table users
 (
-    id           bigint unsigned NOT NULL AUTO_INCREMENT PRIMARY KEY,
-    first_name   varchar(255)    null,
-    last_name    varchar(255)    null,
-    email        varchar(255)    not null,
-    password     varchar(255)    null,
+    id           bigint unsigned not null auto_increment primary key ,
+    first_name   varchar(255) null,
+    last_name    varchar(255) null,
+    email        varchar(255) unique not null,
+    password     varchar(255) null,
     role         enum ('ADMIN','WORKER'),
-    created_date datetime        not null,
-    updated_date datetime        not null,
+    created_date datetime not null,
+    updated_date datetime not null,
     active       boolean default FALSE,
-    email_uuid   varchar(64)     not null,
-    account_id   int             null
+    email_uuid   varchar(64) not null,
+    account_id   int null
 );
 ```
 | id | first_name | last_name | email | password | role | created_date | updated_date | active | email_uuid | account_id |
