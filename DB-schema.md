@@ -129,14 +129,14 @@ CREATE TABLE events
     account_id     int(11)          NOT NULL,
     warehouse_id   int(11)                   DEFAULT NULL,
     author_id      int(11)          NOT NULL,
-    type           enum ('ORGANIZATION', 'TRANSACTION', 'USER', 'ITEM'),
+    name           varchar(32)      NOT NULL,
     transaction_id int(11)                   DEFAULT NULL
 );
 ```
 | id | message | date | org_id | warehouse_id | author_id | type | transaction_id |
 |----|---------|------|--------|--------------|-----------|------|----------------|
-|2707|User has connected|2000-07-27|122|7|34432|USER|NULL|
-|2222|Roshen delivered candies|2005-01-13|235|2|53872|ITEM|66723|
+|2707|User Vasyl login|2000-07-27|122|7|34432|LOGIN|NULL|
+|2222|Phones were shipped from warehouse 12|2005-01-13|235|2|53872|ITEM_SHIPPED|66723|
 ***
 
 ### Transactions
