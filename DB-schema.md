@@ -207,4 +207,4 @@ create table addresses
 | United States  | New York | 151 Pennington Street Brooklyn, NY 11236 |  10004 | 40.6943 | -73.9249 | 1 | null |
 
 ***
-![DB ERD](link_on_erd_here)
+![DB ERD](https://drive.google.com/open?id=1Uu6EirYVyVXb4Qk5C2e_5Q9WJMQNIe-q)
