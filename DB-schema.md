@@ -71,10 +71,12 @@ CREATE TABLE warehouses
     UNIQUE INDEX id_UNIQUE (id ASC) VISIBLE
 );
 
-ALTER TABLE warehouses
-    ADD CONSTRAINT parent
-        FOREIGN KEY (parent_id)
-            REFERENCES warehouses (id);
+constraint parent___fk
+  foreign key (parent_id) references warehouses (id)
+    on update cascade,
+      constraint top_id___fk
+        foreign key (top_warehouse_id) references warehouses (id)
+          on update cascade
 ```
 
 ***
