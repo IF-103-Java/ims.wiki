@@ -6,14 +6,14 @@ https://maps.googleapis.com/maps/api/distancematrix/json?origins=Vancouver+BC|La
 
 ```
 ```scala
-origins=Vancouve|Las+Vegas|New+York
+origins=Vancouver|Las+Vegas|New+York
 destinations=Boston|Arizona|San+Luiz|Detroit|San+Francisco|Washington
 ```
 ### Distance matrix
 
 |    Matrix    | Boston | Arizona | San Luis | Detroit | San Francisco | Washington |
 |--------------|--------|---------|----------|---------|---------------|------------|
-|Las Vegas| 5,129 km | 2,587 km | 2,529 km | 3,999 km | 1,528 km | 320 km   |
+|Vancouver| 5,129 km | 2,587 km | 2,529 km | 3,999 km | 1,528 km | 320 km   |
 |Las Vegas| 4,370 km | 721 km   | 508 km   | 3,239 km | 917 km   | 1,757 km |
 |New York|  346 km   | 3,751 km | 4,200 km | 989 km   | 4,671 km | 4,491 km |
 
