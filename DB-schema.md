@@ -53,6 +53,10 @@ CREATE TABLE account_types
   active              boolean default TRUE
 );
 ```
+| id | name | price | level | max_warehouses | max_warehouse_depth | max_users | max_suppliers | max_clients | active |
+|----|------------|-----------|-------|----------|------|--------------|--------------|--------|------------|
+| 1  | basic | 0 | 1 | 3 | 3 | 3 | 20 | 20 | true |
+| 2  | premium | 300 | 2 | 1000 | 1000 | 10000 | 10000 | 10000 | true |
 ***
 
 ### Warehouses
