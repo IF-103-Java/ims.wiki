@@ -36,6 +36,10 @@ CREATE TABLE accounts
   active       boolean default TRUE
 );
 ```
+| id | name | type_id | admin_id | created_date | active | 
+|----|------------|-----------|-------|----------|------|
+| 1  | travel goods | 2 | 1 | 2019-01-01 13:00:00 | true |
+| 2  | building materials| 2 | 15 | 2019-11-07 14:00:00 | true | 
 ***
 ### Account_types
 ```mysql
