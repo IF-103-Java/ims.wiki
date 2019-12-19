@@ -218,3 +218,31 @@ create table addresses
 
 ***
 ![DB ERD](https://drive.google.com/uc?id=15VFKm0W-Mc8TMmcKZeZQT0GpUcMnPA28)
+
+
+## 3.Trigger
+```sql
+CREATE OR REPLACE FUNCTION is_allowed_to_add_warehouse()
+RETURNS trigger AS
+	$func$
+		BEGIN
+		
+		IF EXISTS ((SELECT COUNT(*) 
+			    FROM users
+			    WHERE (account_id) = (NEW.account_id)) <= 3) THEN
+		   INSERT INTO warehouses
+		   (name, info, capacity, is_bottom, parent_id, account_id, top_warehouse_id, active)
+		   VALUES(NEW.name, NEW.info, NEW.capacity, NEW.is_bottom, NEW.parent_id,
+			 NEW.account_id, NEW.top_warehouse_id, NEW.active)
+		END IF;
+		
+		END
+	$func$;
+```
+```sql
+CREATE TRIGGER insert_before
+BEFORE INSERT 
+ON warehouses
+FOR EACH ROW 
+EXECUTE PROCEDURE is_allowed_to_add_warehouse();
+```
