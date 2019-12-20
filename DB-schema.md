@@ -92,21 +92,18 @@ constraint parent___fk
 |1   | Warehouse_A   |products | 0        | 0         | null 	  | 1          | 1      | 1                |
 |2   | Warehouse_B   |parts    | 0        | 0         | null      | 1 	       | 1      | 2                |
 |3   | Warehouse_1   |sweets   | 0        | 0 	      | null      | 2          | 1      | 3                |
-
 |4   | Section_A1    |products | 0        | 0         | 1 	  | 1          | 1      | 1                |
 |5   | Section_A2    |parts    | 0        | 0         | 1         | 1 	       | 1      | 1                |
 |6   | Section_B1    |metal    | 0        | 0 	      | 2         | 1          | 1      | 2                |
 |7   | Section_B2    |plastic  | 0        | 0 	      | 2         | 1          | 1      | 2                |
 |8   | Section_1-1   |products | 0        | 0 	      | 3         | 2          | 1      | 3                |
 |9   | Section_1-2   |other    | 0        | 0 	      | 3         | 2          | 1      | 3                |
-
 |10   | Shelf_A1-1   |fruit    | 20       | 1         | 1 	  | 4          | 1      | 1                |
 |11   | Shelf_A1-2   |parts    | 10       | 1         | 1         | 4 	       | 1      | 1                |
 |12   | Shelf_B1-1   |metal    | 30       | 1 	      | 2         | 1          | 1      | 2                |
 |13   | Shelf_B1-2   |plastic  | 10       | 1 	      | 2         | 1          | 1      | 2                |
 |14   | Shelf_1-1    |products | 30       | 1	      | 3         | 2          | 1      | 3                |
 |15   | Shelf_1-2    |other    | 20       | 1 	      | 3         | 2          | 1      | 3                |
-
 |16   | Shelf_A2-1   |fruit    | 20       | 1         | 1 	  | 4          | 1      | 1                |
 |17   | Shelf_A2-2   |parts    | 10       | 1         | 1         | 4 	       | 1      | 1                |
 |18   | Shelf_B2-1   |metal    | 30       | 1 	      | 2         | 1          | 1      | 2                |
