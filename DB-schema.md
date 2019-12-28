@@ -162,13 +162,14 @@ CREATE TABLE events
     warehouse_id   int(11)                   DEFAULT NULL,
     author_id      int(11)          NOT NULL,
     name           varchar(32)      NOT NULL,
-    transaction_id int(11)                   DEFAULT NULL
+    transaction_id int(11)                   DEFAULT NULL,
+    notification   tinyint(0)       DEFAULT 0
 );
 ```
-| id | message | date | org_id | warehouse_id | author_id | name | transaction_id |
-|----|---------|------|--------|--------------|-----------|------|----------------|
-|2707|User Vasyl login|2000-07-27|122|7|34432|LOGIN|NULL|
-|2222|Phones were shipped from warehouse 12|2005-01-13|235|12|53872|ITEM_SHIPPED|66723|
+| id | message | date | org_id | warehouse_id | author_id | name | transaction_id | notification |
+|----|---------|------|--------|--------------|-----------|------|----------------|--------------|
+|2707|User Vasyl login|2000-07-27|122|7|34432|LOGIN|NULL| 0 |
+|2222|Phones were shipped from warehouse 12|2005-01-13|235|12|53872|ITEM_SHIPPED|66723| 1 |
 ***
 
 ### Transactions
