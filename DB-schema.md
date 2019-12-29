@@ -59,7 +59,7 @@ CREATE TABLE account_types
 );
 ```
 | id | name | price | level | max_warehouses | max_warehouse_depth | max_users | max_suppliers | max_clients  | deep_warehouse_analytics | item_storage_advisor| active |
-|----|------------|-----------|-------|----------|------|--------------|--------------|--------|------------|
+|----|------------|-----------|-------|----------|------|--------------|--------------|--------|------------|------------|------------|
 | 1  | basic | 0 | 1 | 3 | 3 | 3 | 20 | 20 | true | false | false |
 | 2  | premium | 300 | 2 | 1000 | 1000 | 10000 | 10000 | 10000 | true | true | true |
 ***
