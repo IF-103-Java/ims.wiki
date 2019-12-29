@@ -36,7 +36,7 @@ CREATE TABLE accounts
 );
 ```
 | id | name | type_id | created_date | active | 
-|----|------------|-----------|-------|----------|------|
+|----|------------|-----------|-------|----------|
 | 1  | travel goods | 2 | 2019-01-01 13:00:00 | true |
 | 2  | building materials| 2 | 2019-11-07 14:00:00 | true | 
 ***
