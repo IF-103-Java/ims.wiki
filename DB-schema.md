@@ -35,31 +35,33 @@ CREATE TABLE accounts
   active       boolean default TRUE
 );
 ```
-| id | name | type_id | admin_id | created_date | active | 
+| id | name | type_id | created_date | active | 
 |----|------------|-----------|-------|----------|------|
-| 1  | travel goods | 2 | 1 | 2019-01-01 13:00:00 | true |
-| 2  | building materials| 2 | 15 | 2019-11-07 14:00:00 | true | 
+| 1  | travel goods | 2 | 2019-01-01 13:00:00 | true |
+| 2  | building materials| 2 | 2019-11-07 14:00:00 | true | 
 ***
 ### Account_types
 ```mysql
 CREATE TABLE account_types
 (
   id INT NOT NULL AUTO_INCREMENT PRIMARY KEY,
-  name                VARCHAR(45) NOT NULL,
-  price               DOUBLE      NOT NULL,
-  level               INT         NOT NULL,
-  max_warehouses      INT         NOT NULL,
-  max_warehouse_depth INT         NOT NULL,
-  max_users           INT         NOT NULL,
-  max_suppliers       INT         NOT NULL,
-  max_clients         INT         NOT NULL,
-  active              boolean default TRUE
+  name                     VARCHAR(45) NOT NULL,
+  price                    DOUBLE      NOT NULL,
+  level                    INT         NOT NULL,
+  max_warehouses           INT         NOT NULL,
+  max_warehouse_depth      INT         NOT NULL,
+  max_users                INT         NOT NULL,
+  max_suppliers            INT         NOT NULL,
+  max_clients              INT         NOT NULL,
+  deep_warehouse_analytics boolean     NOT NULL,
+  item_storage_advisor     boolean     NOT NULL,
+  active                   boolean default TRUE
 );
 ```
-| id | name | price | level | max_warehouses | max_warehouse_depth | max_users | max_suppliers | max_clients | active |
+| id | name | price | level | max_warehouses | max_warehouse_depth | max_users | max_suppliers | max_clients  | deep_warehouse_analytics | item_storage_advisor| active |
 |----|------------|-----------|-------|----------|------|--------------|--------------|--------|------------|
-| 1  | basic | 0 | 1 | 3 | 3 | 3 | 20 | 20 | true |
-| 2  | premium | 300 | 2 | 1000 | 1000 | 10000 | 10000 | 10000 | true |
+| 1  | basic | 0 | 1 | 3 | 3 | 3 | 20 | 20 | true | false | false |
+| 2  | premium | 300 | 2 | 1000 | 1000 | 10000 | 10000 | 10000 | true | true | true |
 ***
 
 ### Warehouses
