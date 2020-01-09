@@ -245,7 +245,7 @@ create table addresses
 
 
 ## 3.Trigger
-```sql
+```mysql
 DELIMITER ;;
 CREATE TRIGGER `insert_before_to_add_warehouse`
 BEFORE INSERT 
@@ -262,4 +262,4 @@ BEGIN
 	END IF;
 END 
 DELIMITER ;
-``
+```
